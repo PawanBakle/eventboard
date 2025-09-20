@@ -9,5 +9,5 @@ class Eves(models.Model):
     normalized_value = models.CharField(max_length=100, null=True, blank=True)
     # issue likely in timestamp 
     # timestamp = datetime.date
-    timestamp = models.DateTimeField(null=True, blank=True) 
+    timestamp = models.DateTimeField(auto_now_add=True,null=True, blank=True) 
 

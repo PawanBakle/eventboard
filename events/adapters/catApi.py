@@ -13,14 +13,14 @@ print(pr[0]['width'])
 # will take raw json from coindesk API and convert into model specific table COLUMNS
 # SO made an adapter and its returning normalized value FOR 1 API
 
-
+# NORMALIZING INCOMING API'S and returning normie for MODELS
 # SO ANY FAILURES WILL BE HANDLED HERE, LIKE FAILED FETCH, DROPPED KEYS, ETC, need to handle it gracefully
 def fetch_catapi(raw_json):
     normie = data.json()
     get_id = str(uuid.uuid4())
     return {
         "userId" : str(get_id),
-        "source":"catapu",
+        "source":"catapi",
         "event_type":"cat_posted",
         "payload": data.json(),
         "normalized_value": raw_json[0]['width'],
